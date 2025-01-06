@@ -1,0 +1,1 @@
+[Go to Auth Wiki](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki)
